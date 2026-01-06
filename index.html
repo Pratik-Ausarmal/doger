@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Dogger – Pet Care</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="navbar">
+  <div class="logo">Dogger<span>.</span></div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#faq">FAQ</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-text">
+    <h1>We Care For <span class="dynamic-text"></span></h1>
+    <p>Professional pet care services you can trust</p>
+    <button class="btn" onclick="getStarted(this)">Get Started</button>
+  </div>
+  <img src="https://preview.colorlib.com/theme/dogger/images/dogger_img_1.png">
+</section>
+
+<!-- ✅ UPDATED ABOUT DOGGER -->
+<section class="section about" id="about">
+  <div class="about-wrapper">
+    <div class="about-text">
+      <h2>About Dogger</h2>
+      <p>
+        Dogger is a professional pet care service built with one mission —
+        to provide love, safety, and expert care for every dog.
+        From grooming and training to health checkups,
+        we treat every pet like family.
+      </p>
+
+      <ul class="about-points">
+        <li>✔ Certified & experienced staff</li>
+        <li>✔ Modern pet care techniques</li>
+        <li>✔ Trusted by hundreds of pet owners</li>
+      </ul>
+    </div>
+
+    <div class="about-cards">
+      <div class="about-card">10+<span>Years Experience</span></div>
+      <div class="about-card">1500+<span>Happy Pets</span></div>
+      <div class="about-card">24/7<span>Support</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="stats">
+  <div class="stat">
+    <h3 class="counter" data-target="1500">0</h3>
+    <p>Happy Pets</p>
+  </div>
+  <div class="stat">
+    <h3 class="counter" data-target="75">0</h3>
+    <p>Expert Staff</p>
+  </div>
+  <div class="stat">
+    <h3 class="counter" data-target="18">0</h3>
+    <p>Years Experience</p>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="section services" id="services">
+  <h2>Our Services</h2>
+  <div class="service-grid">
+    <div class="service-card">Dog Checkup</div>
+    <div class="service-card">Dog Training</div>
+    <div class="service-card">Grooming</div>
+    <div class="service-card">Veterinary</div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="section gallery" id="gallery">
+  <h2>Gallery</h2>
+  <div class="gallery-grid">
+    <img src="https://preview.colorlib.com/theme/dogger/images/dogger_img_sm_1.jpg">
+    <img src="https://preview.colorlib.com/theme/dogger/images/dogger_img_sm_2.jpg">
+    <img src="https://preview.colorlib.com/theme/dogger/images/dogger_img_sm_3.jpg">
+    <img src="https://preview.colorlib.com/theme/dogger/images/dogger_img_sm_4.jpg">
+  </div>
+</section>
+
+<!-- ✅ UPDATED FAQ -->
+<section class="section faq" id="faq">
+  <h2>Frequently Asked Questions</h2>
+
+  <div class="faq-box" onclick="toggleFAQ(this)">
+    <div class="faq-question">
+      <span>Do you provide home services?</span>
+      <span class="icon">+</span>
+    </div>
+    <p class="faq-answer">
+      Yes, we provide grooming and training services directly at your home.
+    </p>
+  </div>
+
+  <div class="faq-box" onclick="toggleFAQ(this)">
+    <div class="faq-question">
+      <span>Are your trainers certified?</span>
+      <span class="icon">+</span>
+    </div>
+    <p class="faq-answer">
+      All our trainers are professionally certified and highly experienced.
+    </p>
+  </div>
+
+  <div class="faq-box" onclick="toggleFAQ(this)">
+    <div class="faq-question">
+      <span>How do I contact Dogger?</span>
+      <span class="icon">+</span>
+    </div>
+    <p class="faq-answer">
+      You can contact us using the Contact Us form below.
+    </p>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section contact" id="contact">
+  <h2>Contact Us</h2>
+  <form onsubmit="sendMessage(event,this)">
+    <input type="text" placeholder="Name" required>
+    <input type="email" placeholder="Email" required>
+   <input type="text" placeholder="Message" required>
+    <button class="btn">Send Message</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2026 Dogger Pet Care. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
